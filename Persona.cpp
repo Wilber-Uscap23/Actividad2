@@ -10,7 +10,7 @@ class Persona{
         Persona(){
         }
         Persona(string c,string nom,string ape,string dir,string fn,int tel, bool gen){
-        c = cui;
+        cui = c;
         nombres = nom;
         apellidos = ape;
         direccion = dir;
